@@ -35,4 +35,27 @@ h1 {
   background: #f9fafb;
   border: 1px solid #e5e7eb;
   border-radius: 6px;
+
+}
+
+.priority {
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.priority-high {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.priority-medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.priority-low {
+  background: #dcfce7;
+  color: #15803d;
 }
